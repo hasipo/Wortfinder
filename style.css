@@ -1,0 +1,39 @@
+:root{--bg:#f6f4ef;--card:#fff;--fg:#1c1c1c;--accent:#1f5f8b}
+@media (prefers-color-scheme:dark){:root{--bg:#16191c;--card:#23282d;--fg:#f0f0f0;--accent:#6fb3e0}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;font:18px/1.35 system-ui,sans-serif;background:var(--bg);color:var(--fg);padding-bottom:90px}
+button,input,select{font:inherit;color:var(--fg);background:var(--card);border:2px solid #8886;border-radius:14px;padding:10px 14px}
+input,select{width:100%}
+button{cursor:pointer}.primary{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+header{position:sticky;top:0;background:var(--bg);z-index:2}
+#story{display:flex;gap:8px;padding:8px}#storyWords{flex:1;display:flex;gap:6px;overflow-x:auto;align-items:center;white-space:nowrap}
+#storyWords b{background:var(--card);border-radius:10px;padding:6px 10px}
+main{max-width:620px;margin:auto;padding:12px}
+h2{margin:6px 0 12px;font-size:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:10px}
+.tile{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;min-height:105px;justify-content:center;overflow-wrap:anywhere;hyphens:auto}
+.tile i{font-style:normal;font-size:44px;line-height:1}.tile img{width:100%;height:80px;object-fit:cover;border-radius:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.chips button{padding:6px 12px;font-size:16px}.chips .on{background:var(--accent);color:var(--bg)}
+.row{display:flex;gap:8px;margin:10px 0;flex-wrap:wrap}
+canvas{display:block;width:100%;aspect-ratio:1;background:#fff;border:2px solid #8886;border-radius:16px;touch-action:none}
+.scene{overflow:auto;max-height:65vh;border-radius:14px}.scene div{position:relative}.scene img{width:100%;display:block}
+.dot{position:absolute;transform:translate(-50%,-50%);width:34px;height:34px;padding:0;border-radius:50%;background:#ffd23f;border:3px solid #000;color:#000}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid #8886}
+nav button{flex:1;border:0;border-radius:0;display:flex;flex-direction:column;align-items:center;font-size:24px}nav span{font-size:14px}
+nav .on{color:var(--accent);font-weight:700;box-shadow:inset 0 3px var(--accent)}
+dialog{border:0;border-radius:20px;background:var(--card);color:var(--fg);width:min(92vw,420px);text-align:center}
+dialog::backdrop{background:#000a}dialog .big{font-size:96px}dialog img{max-width:100%;max-height:40vh;border-radius:12px}
+dialog form{display:flex;flex-direction:column;gap:10px;text-align:left}
+.question{text-align:center}.question i{font-style:normal;font-size:72px}
+.answers{display:grid;gap:10px;margin-bottom:18px}.answers button{font-size:24px;padding:16px}.answers .yes{border-color:#2e9d4e}.answers .no{border-color:#d0453a}
+label.check{display:flex;gap:10px;padding:8px 0;align-items:center}label.check input{width:24px;height:24px;flex:none}summary{padding:10px 0;cursor:pointer}
+.top{display:flex;justify-content:space-between;align-items:center;padding:8px 12px}#ai{font-size:15px;padding:6px 12px}
+button.ai,#ai{border-color:#8b5cf6}section{margin-top:22px;border-top:1px solid #8884;padding-top:6px}section>button,section>input,section>select{margin-bottom:8px}
+.center{justify-content:center}.nowrap{flex-wrap:nowrap}.nowrap button{flex:none}
+.word{font-size:40px;font-weight:700;margin:16px 0}
+.upload{display:block;border:2px dashed #8888;border-radius:14px;padding:12px;margin:10px 0;text-align:center}.upload input{border:0;margin-top:6px}
+.preview{text-align:center}.preview i{font-style:normal;font-size:80px}.preview img{max-width:100%;max-height:180px;border-radius:12px}
+.emojis{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px}.emojis button{font-size:28px;padding:6px 10px;flex:none}
+.status{display:flex;flex-wrap:wrap;gap:6px}.status span{border:1px solid #8886;border-radius:10px;padding:2px 8px;font-size:15px}.status .ok{background:#2e9d4e;color:#fff}
+.grid.wide{grid-template-columns:repeat(2,1fr)}nav button{padding:8px 0;min-width:0;font-size:22px}nav span{font-size:12px}
+#toast{position:fixed;left:12px;right:12px;bottom:80px;background:#8b5cf6;color:#fff;padding:12px;border-radius:12px;text-align:center;z-index:3}

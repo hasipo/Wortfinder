@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wortfinder</title>
+<meta name="claude:search" content="Ein deutsches Bilderwörterbuch: Man tippt Orte und Bilder an, oder Fragen beantwortet, um Wörter zu finden, oder malt etwas und bekommt Vorschläge. Eigene Wörter und Fotos lassen sich ergänzen.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#1f5f8b">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="top"><b>Wortfinder</b><button id="ai">✨ KI</button></div>
+  <div id="story" hidden><div id="storyWords"></div><button id="say">🔊</button><button id="clearStory" aria-label="Leeren">✕</button></div>
+</header>
+<main id="main"></main>
+<nav>
+  <button data-tab="words">📚<span>Wörter</span></button>
+  <button data-tab="guess">❓<span>Raten</span></button>
+  <button data-tab="draw">✏️<span>Malen</span></button>
+  <button data-tab="pictures">🖼️<span>Bilder</span></button>
+  <button data-tab="add">➕<span>Neu</span></button>
+</nav>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" hidden></div>
+<script>addEventListener('error',e=>{const p=document.createElement('p');p.textContent='Fehler: '+(e.message||'Datei nicht geladen');document.body.prepend(p)})</script>
+<script src="words.js"></script>
+<script src="labels.js"></script>
+<script src="questions.js"></script>
+<script src="recognize.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
